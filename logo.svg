@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shellGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c14e"/>
+      <stop offset="100%" stop-color="#d8331a"/>
+    </linearGradient>
+    <linearGradient id="flameGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#d8331a"/>
+      <stop offset="100%" stop-color="#f2a93b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="#1c1410"/>
+  <circle cx="32" cy="32" r="31" fill="none" stroke="#f2a93b" stroke-width="2"/>
+  <path d="M8 36 C8 26, 20 18, 32 18 C44 18, 56 26, 56 36 C56 38, 54 40, 52 39 C46 36, 38 34, 32 34 C26 34, 18 36, 12 39 C10 40, 8 38, 8 36 Z" fill="url(#shellGrad)"/>
+  <path d="M16 33 C16 27, 23 22, 32 22 C41 22, 48 27, 48 33" fill="none" stroke="#a8230f" stroke-width="1.5" opacity="0.5"/>
+  <circle cx="24" cy="30" r="2" fill="#5c7a3a"/>
+  <circle cx="32" cy="32" r="2" fill="#fff"/>
+  <circle cx="40" cy="30" r="2" fill="#d8331a"/>
+  <circle cx="28" cy="27" r="1.6" fill="#5c7a3a"/>
+  <circle cx="36" cy="27" r="1.6" fill="#fff"/>
+  <path d="M30 12 C28 16, 32 16, 31 20 C35 17, 33 13, 30 12 Z" fill="url(#flameGrad)"/>
+</svg>
